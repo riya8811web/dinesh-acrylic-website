@@ -1,0 +1,6 @@
+{
+  "name": "Dinesh Acrylic House",
+  "description": "Premier wholesale supplier of cast acrylic, gold mirror, polycarbonate, PVC sunboard, diffuser, and EVA sheets with an instant custom-cut pricing calculator, CAD laser-cut upload, and dual-branch booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
